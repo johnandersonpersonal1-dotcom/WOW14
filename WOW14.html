@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p>Enter a number then click the button:</p>
+        <input id="id" type="number" min="100" max="300" required>
+        <button onclick="myFunction()">Totally not a suspicious button.</button>
+
+        <p id="res"></p>
+
+        <script>
+            function myFunction() {
+                var none = document.getElementById("id");
+                if (!none.checkValidity()) {
+                    document.getElementById("res").innerHTML = none.validationMessage;
+                } else {
+                    document.getElementById("res").innerHTML = "Valid input: " + none.value;
+                }
+            }
+            
+        </script>
+    </body>
+</html>
